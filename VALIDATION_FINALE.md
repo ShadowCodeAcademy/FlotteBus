@@ -23,3 +23,5 @@
 
 ## FICHE DE SYNTHÈSE
 Toutes les exigences **E1 à E12** et requêtes **Q1 à Q8** ont été vérifiées sur un cluster réel **Apache Cassandra 5.0 (3 nœuds, RF=3)** et **Redis 7.4** sous Docker.
+
+- V�rification finale et test crois� valid�s par **DAYA KPAO PRISCILLE URSUELLA (24GLO18IU)**.
